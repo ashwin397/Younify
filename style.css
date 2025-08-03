@@ -1,0 +1,23 @@
+#box1{
+  overflow: scroll;
+  width: 700px;
+  height: 700px;
+  border: solid;
+  border-color: white;
+  border-radius: 50px;
+  background: transparent;
+  backdrop-filter: blur(30px);
+  color: white;
+}
+body{
+  background-image: url("Man.png");
+}
+a{
+  color: aliceblue;
+}
+h1{
+  color: white;
+}
+img{
+  height: 600px;
+}
